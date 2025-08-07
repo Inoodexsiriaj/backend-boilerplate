@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "E:\\backend-boilerplate\\logs\\.c31ad3e4ad34062aad17bda0f0d9edd6deef28be-audit.json",
+    "files": [
+        {
+            "date": 1754568115546,
+            "name": "E:\\backend-boilerplate\\logs\\error-2025-08-07.log",
+            "hash": "c0fc7fc395365b1dea9617edd4d77afa7c834211567c087fe69628beda4ca970"
+        }
+    ],
+    "hashType": "sha256"
+}
